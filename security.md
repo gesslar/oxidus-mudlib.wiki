@@ -1,4 +1,4 @@
-# distinct_array {#distinct_array}
+# distinct_array
 
 ## SYNOPSIS
 
@@ -18,7 +18,7 @@ Returns a new array containing the distinct elements of the input
 array.
 
 
-# remove_array_element {#remove_array_element}
+# remove_array_element
 
 ## SYNOPSIS
 
@@ -42,7 +42,7 @@ array. If start is greater than end, the new array will contain
 all the elements of the input array.
 
 
-# reverse_array {#reverse_array}
+# reverse_array
 
 ## SYNOPSIS
 
@@ -62,7 +62,7 @@ Returns a new array with the elements of the input array in
 reverse order.
 
 
-# splice {#splice}
+# splice
 
 ## SYNOPSIS
 
@@ -86,7 +86,7 @@ and/or adding new elements. Returns a new array with the
 modifications.
 
 
-# base64_decode {#base64_decode}
+# base64_decode
 
 ## SYNOPSIS
 
@@ -105,7 +105,7 @@ modifications.
 Decodes a given Base64 encoded string.
 
 
-# base64_encode {#base64_encode}
+# base64_encode
 
 ## SYNOPSIS
 
@@ -124,7 +124,7 @@ Decodes a given Base64 encoded string.
 Encodes a given string or buffer into Base64 format.
 
 
-# data_del {#data_del}
+# data_del
 
 ## SYNOPSIS
 
@@ -144,7 +144,7 @@ Encodes a given string or buffer into Base64 format.
 Deletes the key-value pair from the file.
 
 
-# data_inc {#data_inc}
+# data_inc
 
 ## SYNOPSIS
 
@@ -167,7 +167,7 @@ by the specified amount. If the key does not exist, it is
 created with the increment value.
 
 
-# data_value {#data_value}
+# data_value
 
 ## SYNOPSIS
 
@@ -188,7 +188,7 @@ created with the increment value.
 Retrieves the value associated with a given key from a file.
 
 
-# data_write {#data_write}
+# data_write
 
 ## SYNOPSIS
 
@@ -206,7 +206,7 @@ Writes a key-value pair to a file. If the key already exists,
 the value is updated.
 
 
-# get_long {#get_long}
+# get_long
 
 ## SYNOPSIS
 
@@ -227,7 +227,7 @@ Returns the long description of an object, optionally
 including extra long descriptions.
 
 
-# get_short {#get_short}
+# get_short
 
 ## SYNOPSIS
 
@@ -248,7 +248,7 @@ Returns the short description of an object, optionally
 including extra short descriptions in parentheses.
 
 
-# assure_dir {#assure_dir}
+# assure_dir
 
 ## SYNOPSIS
 
@@ -268,7 +268,7 @@ Ensures that a directory exists by creating it and its parent
 directories if necessary.
 
 
-# query_directory {#query_directory}
+# query_directory
 
 ## SYNOPSIS
 
@@ -288,7 +288,7 @@ Returns the directory of the given object. If no object is
 provided, it defaults to the previous object.
 
 
-# cap_significant_words {#cap_significant_words}
+# cap_significant_words
 
 ## SYNOPSIS
 
@@ -310,7 +310,7 @@ insignificant words. Optionally capitalizes the first word
 as a title.
 
 
-# cap_words {#cap_words}
+# cap_words
 
 ## SYNOPSIS
 
@@ -329,7 +329,7 @@ as a title.
 Capitalizes the first letter of each word in a string.
 
 
-# objective {#objective}
+# objective
 
 ## SYNOPSIS
 
@@ -349,7 +349,7 @@ Returns the objective pronoun corresponding to the object's
 gender. Defaults to "it" for non-string or unknown gender.
 
 
-# possessive {#possessive}
+# possessive
 
 ## SYNOPSIS
 
@@ -369,7 +369,7 @@ Returns the possessive adjective corresponding to the object's
 gender. Defaults to "its" for non-string or unknown gender.
 
 
-# possessive_noun {#possessive_noun}
+# possessive_noun
 
 ## SYNOPSIS
 
@@ -389,7 +389,7 @@ Returns the possessive form of a noun. If the noun ends with 's',
 it adds an apostrophe; otherwise, it adds 's.
 
 
-# possessive_pronoun {#possessive_pronoun}
+# possessive_pronoun
 
 ## SYNOPSIS
 
@@ -409,7 +409,7 @@ Returns the possessive pronoun corresponding to the object's
 gender. Defaults to "its" for non-string or unknown gender.
 
 
-# reflexive {#reflexive}
+# reflexive
 
 ## SYNOPSIS
 
@@ -429,7 +429,7 @@ Returns the reflexive pronoun corresponding to the object's
 gender. Defaults to "itself" for non-string or unknown gender.
 
 
-# subjective {#subjective}
+# subjective
 
 ## SYNOPSIS
 
@@ -449,7 +449,7 @@ Returns the subjective pronoun corresponding to the object's
 gender. Defaults to "it" for non-string or unknown gender.
 
 
-# cfile_exists {#cfile_exists}
+# cfile_exists
 
 ## SYNOPSIS
 
@@ -468,7 +468,7 @@ gender. Defaults to "it" for non-string or unknown gender.
 Checks if a compiled file (.c) exists.
 
 
-# directory_exists {#directory_exists}
+# directory_exists
 
 ## SYNOPSIS
 
@@ -487,7 +487,7 @@ Checks if a compiled file (.c) exists.
 Checks if a directory exists.
 
 
-# file_exists {#file_exists}
+# file_exists
 
 ## SYNOPSIS
 
@@ -506,7 +506,7 @@ Checks if a directory exists.
 Checks if a file exists.
 
 
-# ofile_exists {#ofile_exists}
+# ofile_exists
 
 ## SYNOPSIS
 
@@ -525,7 +525,7 @@ Checks if a file exists.
 Checks if a save file exists.
 
 
-# user_exists {#user_exists}
+# user_exists
 
 ## SYNOPSIS
 
@@ -544,7 +544,7 @@ Checks if a save file exists.
 Checks if a user data file exists.
 
 
-# assure_file {#assure_file}
+# assure_file
 
 ## SYNOPSIS
 
@@ -560,7 +560,7 @@ Given a file, ensures that the directory structure leading to
 the file exists, creating directories as needed.
 
 
-# dir_file {#dir_file}
+# dir_file
 
 ## SYNOPSIS
 
@@ -580,7 +580,7 @@ Given a path, returns an array containing the directory and file
 name components.
 
 
-# explode_file {#explode_file}
+# explode_file
 
 ## SYNOPSIS
 
@@ -600,7 +600,7 @@ Reads a file and returns its content as an array of lines,
 excluding comment lines and empty lines.
 
 
-# file_owner {#file_owner}
+# file_owner
 
 ## SYNOPSIS
 
@@ -619,7 +619,7 @@ excluding comment lines and empty lines.
 Determines the owner of a file based on its path.
 
 
-# implode_file {#implode_file}
+# implode_file
 
 ## SYNOPSIS
 
@@ -637,7 +637,7 @@ Writes an array of lines to a specified file, optionally
 overwriting the existing content.
 
 
-# log_file {#log_file}
+# log_file
 
 ## SYNOPSIS
 
@@ -658,7 +658,7 @@ overwriting the existing content.
 Writes a log message to a specified log file.
 
 
-# query_file_name {#query_file_name}
+# query_file_name
 
 ## SYNOPSIS
 
@@ -677,7 +677,7 @@ Writes a log message to a specified log file.
 Returns the name of the file corresponding to a given object.
 
 
-# tail {#tail}
+# tail
 
 ## SYNOPSIS
 
@@ -698,7 +698,7 @@ Returns the last few lines of a file, similar to the Unix
 `tail` command.
 
 
-# temp_file {#temp_file}
+# temp_file
 
 ## SYNOPSIS
 
@@ -717,7 +717,7 @@ Returns the last few lines of a file, similar to the Unix
 Generates a temporary file name based on the provided argument.
 
 
-# assemble_call_back {#assemble_call_back}
+# assemble_call_back
 
 ## SYNOPSIS
 
@@ -752,7 +752,7 @@ function and any additional arguments.
 5. Returns the assembled callback as an array.
 
 
-# call_back {#call_back}
+# call_back
 
 ## SYNOPSIS
 
@@ -772,7 +772,7 @@ function and any additional arguments.
 Executes a callback with the given arguments.
 
 
-# call_trace {#call_trace}
+# call_trace
 
 ## SYNOPSIS
 
@@ -791,7 +791,7 @@ Executes a callback with the given arguments.
 Returns a formatted string of the current call stack trace.
 
 
-# valid_function {#valid_function}
+# valid_function
 
 ## SYNOPSIS
 
@@ -811,7 +811,7 @@ Checks if a given function is valid and not owned by a destructed
 object.
 
 
-# consolidate {#consolidate}
+# consolidate
 
 ## SYNOPSIS
 
@@ -832,7 +832,7 @@ Returns a consolidated string for a given quantity and item
 description, handling pluralization and special cases.
 
 
-# int_string {#int_string}
+# int_string
 
 ## SYNOPSIS
 
@@ -851,7 +851,7 @@ description, handling pluralization and special cases.
 Converts a numerical number to its worded number representation.
 
 
-# ordinal {#ordinal}
+# ordinal
 
 ## SYNOPSIS
 
@@ -870,7 +870,7 @@ Converts a numerical number to its worded number representation.
 Converts an integer to its ordinal string representation.
 
 
-# identify {#identify}
+# identify
 
 ## SYNOPSIS
 
@@ -892,7 +892,7 @@ purposes, handling various data types and preventing deep
 recursion.
 
 
-# json_decode {#json_decode}
+# json_decode
 
 ## SYNOPSIS
 
@@ -911,7 +911,7 @@ recursion.
 Deserializes a JSON string into an LPC value.
 
 
-# json_encode {#json_encode}
+# json_encode
 
 ## SYNOPSIS
 
@@ -931,7 +931,7 @@ Deserializes a JSON string into an LPC value.
 Serializes an LPC value into a JSON string.
 
 
-# element_of_weighted {#element_of_weighted}
+# element_of_weighted
 
 ## SYNOPSIS
 
@@ -950,7 +950,7 @@ Serializes an LPC value into a JSON string.
 Selects an element from a weighted mapping based on their weights.
 
 
-# pretty_map {#pretty_map}
+# pretty_map
 
 ## SYNOPSIS
 
@@ -970,7 +970,7 @@ Returns a formatted string representation of a mapping, removing
 any size annotations.
 
 
-# tell {#tell}
+# tell
 
 ## SYNOPSIS
 
@@ -988,7 +988,7 @@ Sends a direct message to the specified object without considering
 containment hierarchy.
 
 
-# tell_all {#tell_all}
+# tell_all
 
 ## SYNOPSIS
 
@@ -1007,7 +1007,7 @@ Sends a message to all objects in the same environment, regardless
 of their position in the containment hierarchy.
 
 
-# tell_direct {#tell_direct}
+# tell_direct
 
 ## SYNOPSIS
 
@@ -1025,7 +1025,7 @@ Sends a direct message to the specified object without considering
 containment hierarchy.
 
 
-# tell_down {#tell_down}
+# tell_down
 
 ## SYNOPSIS
 
@@ -1044,7 +1044,7 @@ Sends a message downward through the containment hierarchy, such
 as from a container to all objects it contains.
 
 
-# tell_up {#tell_up}
+# tell_up
 
 ## SYNOPSIS
 
@@ -1064,7 +1064,7 @@ from an object to its container, and further up to the room or
 environment.
 
 
-# percent {#percent}
+# percent
 
 ## SYNOPSIS
 
@@ -1084,7 +1084,7 @@ environment.
 Calculates the percentage of `a` out of `b`.
 
 
-# percent_of {#percent_of}
+# percent_of
 
 ## SYNOPSIS
 
@@ -1104,7 +1104,7 @@ Calculates the percentage of `a` out of `b`.
 Calculates what percentage `a` is of `b`.
 
 
-# range {#range}
+# range
 
 ## SYNOPSIS
 
@@ -1125,7 +1125,7 @@ Calculates what percentage `a` is of `b`.
 Ensures a value is within a specified range.
 
 
-# remainder {#remainder}
+# remainder
 
 ## SYNOPSIS
 
@@ -1145,7 +1145,7 @@ Ensures a value is within a specified range.
 Calculates the remainder of `a` divided by `b`.
 
 
-# sum {#sum}
+# sum
 
 ## SYNOPSIS
 
@@ -1164,7 +1164,7 @@ Calculates the remainder of `a` divided by `b`.
 Calculates the sum of all elements in an array.
 
 
-# find_ob {#find_ob}
+# find_ob
 
 ## SYNOPSIS
 
@@ -1186,7 +1186,7 @@ Searches for an object within a container or environment
 using the specified criteria.
 
 
-# get_object {#get_object}
+# get_object
 
 ## SYNOPSIS
 
@@ -1207,7 +1207,7 @@ Attempts to locate an object by the given name and returns the
 object pointer if found.
 
 
-# get_objects {#get_objects}
+# get_objects
 
 ## SYNOPSIS
 
@@ -1229,7 +1229,7 @@ Locates objects based on the specified search string, which can
 include various search criteria and options.
 
 
-# getoid {#getoid}
+# getoid
 
 ## SYNOPSIS
 
@@ -1248,7 +1248,7 @@ include various search criteria and options.
 Retrieves the unique object ID of the given object.
 
 
-# top_environment {#top_environment}
+# top_environment
 
 ## SYNOPSIS
 
@@ -1268,7 +1268,7 @@ Retrieves the top-level environment of the specified object,
 traversing up through nested environments.
 
 
-# resolve_path {#resolve_path}
+# resolve_path
 
 ## SYNOPSIS
 
@@ -1289,7 +1289,7 @@ Resolves a given path relative to the current path, handling
 special cases such as user directories and relative paths.
 
 
-# assure_object_save_dir {#assure_object_save_dir}
+# assure_object_save_dir
 
 ## SYNOPSIS
 
@@ -1309,7 +1309,7 @@ Ensures the save directory for the specified object exists,
 creating it if necessary.
 
 
-# object_save_directory {#object_save_directory}
+# object_save_directory
 
 ## SYNOPSIS
 
@@ -1328,7 +1328,7 @@ creating it if necessary.
 Returns the save directory path for the specified object.
 
 
-# object_save_file {#object_save_file}
+# object_save_file
 
 ## SYNOPSIS
 
@@ -1347,7 +1347,7 @@ Returns the save directory path for the specified object.
 Returns the save file path for the specified object.
 
 
-# adminp {#adminp}
+# adminp
 
 ## SYNOPSIS
 
@@ -1366,7 +1366,7 @@ Returns the save file path for the specified object.
 Checks if a user has admin privileges.
 
 
-# devp {#devp}
+# devp
 
 ## SYNOPSIS
 
@@ -1385,7 +1385,7 @@ Checks if a user has admin privileges.
 Checks if a user has developer privileges.
 
 
-# is_member {#is_member}
+# is_member
 
 ## SYNOPSIS
 
@@ -1405,7 +1405,7 @@ Checks if a user has developer privileges.
 Checks if a user is a member of a specified group.
 
 
-# wizardp {#wizardp}
+# wizardp
 
 ## SYNOPSIS
 

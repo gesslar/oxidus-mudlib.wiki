@@ -1,4 +1,4 @@
-# distinct_array {#distinct_array}
+# distinct_array
 
 ## SYNOPSIS
 
@@ -18,7 +18,7 @@ Returns a new array containing the distinct elements of the input
 array.
 
 
-# remove_array_element {#remove_array_element}
+# remove_array_element
 
 ## SYNOPSIS
 
@@ -42,7 +42,7 @@ array. If start is greater than end, the new array will contain
 all the elements of the input array.
 
 
-# reverse_array {#reverse_array}
+# reverse_array
 
 ## SYNOPSIS
 
@@ -62,7 +62,7 @@ Returns a new array with the elements of the input array in
 reverse order.
 
 
-# splice {#splice}
+# splice
 
 ## SYNOPSIS
 
@@ -86,7 +86,7 @@ and/or adding new elements. Returns a new array with the
 modifications.
 
 
-# base64_decode {#base64_decode}
+# base64_decode
 
 ## SYNOPSIS
 
@@ -105,7 +105,7 @@ modifications.
 Decodes a given Base64 encoded string.
 
 
-# base64_encode {#base64_encode}
+# base64_encode
 
 ## SYNOPSIS
 
@@ -124,7 +124,7 @@ Decodes a given Base64 encoded string.
 Encodes a given string or buffer into Base64 format.
 
 
-# data_del {#data_del}
+# data_del
 
 ## SYNOPSIS
 
@@ -144,7 +144,7 @@ Encodes a given string or buffer into Base64 format.
 Deletes the key-value pair from the file.
 
 
-# data_inc {#data_inc}
+# data_inc
 
 ## SYNOPSIS
 
@@ -167,7 +167,7 @@ by the specified amount. If the key does not exist, it is
 created with the increment value.
 
 
-# data_value {#data_value}
+# data_value
 
 ## SYNOPSIS
 
@@ -188,7 +188,7 @@ created with the increment value.
 Retrieves the value associated with a given key from a file.
 
 
-# data_write {#data_write}
+# data_write
 
 ## SYNOPSIS
 
@@ -206,7 +206,7 @@ Writes a key-value pair to a file. If the key already exists,
 the value is updated.
 
 
-# get_long {#get_long}
+# get_long
 
 ## SYNOPSIS
 
@@ -227,7 +227,7 @@ Returns the long description of an object, optionally
 including extra long descriptions.
 
 
-# get_short {#get_short}
+# get_short
 
 ## SYNOPSIS
 
@@ -248,7 +248,7 @@ Returns the short description of an object, optionally
 including extra short descriptions in parentheses.
 
 
-# assure_dir {#assure_dir}
+# assure_dir
 
 ## SYNOPSIS
 
@@ -268,7 +268,7 @@ Ensures that a directory exists by creating it and its parent
 directories if necessary.
 
 
-# query_directory {#query_directory}
+# query_directory
 
 ## SYNOPSIS
 
@@ -288,7 +288,7 @@ Returns the directory of the given object. If no object is
 provided, it defaults to the previous object.
 
 
-# cap_significant_words {#cap_significant_words}
+# cap_significant_words
 
 ## SYNOPSIS
 
@@ -310,7 +310,7 @@ insignificant words. Optionally capitalizes the first word
 as a title.
 
 
-# cap_words {#cap_words}
+# cap_words
 
 ## SYNOPSIS
 
@@ -329,7 +329,7 @@ as a title.
 Capitalizes the first letter of each word in a string.
 
 
-# objective {#objective}
+# objective
 
 ## SYNOPSIS
 
@@ -349,7 +349,7 @@ Returns the objective pronoun corresponding to the object's
 gender. Defaults to "it" for non-string or unknown gender.
 
 
-# possessive {#possessive}
+# possessive
 
 ## SYNOPSIS
 
@@ -369,7 +369,7 @@ Returns the possessive adjective corresponding to the object's
 gender. Defaults to "its" for non-string or unknown gender.
 
 
-# possessive_noun {#possessive_noun}
+# possessive_noun
 
 ## SYNOPSIS
 
@@ -389,7 +389,7 @@ Returns the possessive form of a noun. If the noun ends with 's',
 it adds an apostrophe; otherwise, it adds 's.
 
 
-# possessive_pronoun {#possessive_pronoun}
+# possessive_pronoun
 
 ## SYNOPSIS
 
@@ -409,7 +409,7 @@ Returns the possessive pronoun corresponding to the object's
 gender. Defaults to "its" for non-string or unknown gender.
 
 
-# reflexive {#reflexive}
+# reflexive
 
 ## SYNOPSIS
 
@@ -429,7 +429,7 @@ Returns the reflexive pronoun corresponding to the object's
 gender. Defaults to "itself" for non-string or unknown gender.
 
 
-# subjective {#subjective}
+# subjective
 
 ## SYNOPSIS
 
@@ -449,7 +449,7 @@ Returns the subjective pronoun corresponding to the object's
 gender. Defaults to "it" for non-string or unknown gender.
 
 
-# cfile_exists {#cfile_exists}
+# cfile_exists
 
 ## SYNOPSIS
 
@@ -468,7 +468,7 @@ gender. Defaults to "it" for non-string or unknown gender.
 Checks if a compiled file (.c) exists.
 
 
-# directory_exists {#directory_exists}
+# directory_exists
 
 ## SYNOPSIS
 
@@ -487,7 +487,7 @@ Checks if a compiled file (.c) exists.
 Checks if a directory exists.
 
 
-# file_exists {#file_exists}
+# file_exists
 
 ## SYNOPSIS
 
@@ -506,7 +506,7 @@ Checks if a directory exists.
 Checks if a file exists.
 
 
-# ofile_exists {#ofile_exists}
+# ofile_exists
 
 ## SYNOPSIS
 
@@ -525,7 +525,7 @@ Checks if a file exists.
 Checks if a save file exists.
 
 
-# user_exists {#user_exists}
+# user_exists
 
 ## SYNOPSIS
 

@@ -1,4 +1,4 @@
-# distinct_array {#distinct_array}
+# distinct_array
 
 ## SYNOPSIS
 
@@ -18,7 +18,7 @@ Returns a new array containing the distinct elements of the input
 array.
 
 
-# remove_array_element {#remove_array_element}
+# remove_array_element
 
 ## SYNOPSIS
 
@@ -42,7 +42,7 @@ array. If start is greater than end, the new array will contain
 all the elements of the input array.
 
 
-# reverse_array {#reverse_array}
+# reverse_array
 
 ## SYNOPSIS
 
@@ -62,7 +62,7 @@ Returns a new array with the elements of the input array in
 reverse order.
 
 
-# splice {#splice}
+# splice
 
 ## SYNOPSIS
 
