@@ -4,141 +4,141 @@
 
 | | | |
 |-|-|-|
-|[distinct_array](arrays.md#distinct_array)|[remove_array_element](arrays.md#remove_array_element)|[reverse_array](arrays.md#reverse_array)|
-|[splice](arrays.md#splice)| | |
+|[distinct_array](arrays#distinct_array)|[remove_array_element](arrays#remove_array_element)|[reverse_array](arrays#reverse_array)|
+|[splice](arrays#splice)| | |
 ### base64.c
 
 | | | |
 |-|-|-|
-|[base64_decode](base64.md#base64_decode)|[base64_encode](base64.md#base64_encode)| |
+|[base64_decode](base64#base64_decode)|[base64_encode](base64#base64_encode)| |
 ### data.c
 
 | | | |
 |-|-|-|
-|[data_del](data.md#data_del)|[data_inc](data.md#data_inc)|[data_value](data.md#data_value)|
-|[data_write](data.md#data_write)| | |
+|[data_del](data#data_del)|[data_inc](data#data_inc)|[data_value](data#data_value)|
+|[data_write](data#data_write)| | |
 ### description.c
 
 | | | |
 |-|-|-|
-|[get_long](description.md#get_long)|[get_short](description.md#get_short)| |
+|[get_long](description#get_long)|[get_short](description#get_short)| |
 ### directory.c
 
 | | | |
 |-|-|-|
-|[assure_dir](directory.md#assure_dir)|[query_directory](directory.md#query_directory)| |
+|[assure_dir](directory#assure_dir)|[query_directory](directory#query_directory)| |
 ### english.c
 
 | | | |
 |-|-|-|
-|[cap_significant_words](english.md#cap_significant_words)|[cap_words](english.md#cap_words)|[objective](english.md#objective)|
-|[possessive](english.md#possessive)|[possessive_noun](english.md#possessive_noun)|[possessive_pronoun](english.md#possessive_pronoun)|
-|[reflexive](english.md#reflexive)|[subjective](english.md#subjective)| |
+|[cap_significant_words](english#cap_significant_words)|[cap_words](english#cap_words)|[objective](english#objective)|
+|[possessive](english#possessive)|[possessive_noun](english#possessive_noun)|[possessive_pronoun](english#possessive_pronoun)|
+|[reflexive](english#reflexive)|[subjective](english#subjective)| |
 ### exists.c
 
 | | | |
 |-|-|-|
-|[cfile_exists](exists.md#cfile_exists)|[directory_exists](exists.md#directory_exists)|[file_exists](exists.md#file_exists)|
-|[ofile_exists](exists.md#ofile_exists)|[user_exists](exists.md#user_exists)| |
+|[cfile_exists](exists#cfile_exists)|[directory_exists](exists#directory_exists)|[file_exists](exists#file_exists)|
+|[ofile_exists](exists#ofile_exists)|[user_exists](exists#user_exists)| |
 ### file.c
 
 | | | |
 |-|-|-|
-|[assure_file](file.md#assure_file)|[dir_file](file.md#dir_file)|[explode_file](file.md#explode_file)|
-|[file_owner](file.md#file_owner)|[implode_file](file.md#implode_file)|[log_file](file.md#log_file)|
-|[query_file_name](file.md#query_file_name)|[tail](file.md#tail)|[temp_file](file.md#temp_file)|
+|[assure_file](file#assure_file)|[dir_file](file#dir_file)|[explode_file](file#explode_file)|
+|[file_owner](file#file_owner)|[implode_file](file#implode_file)|[log_file](file#log_file)|
+|[query_file_name](file#query_file_name)|[tail](file#tail)|[temp_file](file#temp_file)|
 ### function.c
 
 | | | |
 |-|-|-|
-|[assemble_call_back](function.md#assemble_call_back)|[call_back](function.md#call_back)|[call_trace](function.md#call_trace)|
-|[valid_function](function.md#valid_function)| | |
+|[assemble_call_back](function#assemble_call_back)|[call_back](function#call_back)|[call_trace](function#call_trace)|
+|[valid_function](function#valid_function)| | |
 ### grammar.c
 
 | | | |
 |-|-|-|
-|[consolidate](grammar.md#consolidate)|[int_string](grammar.md#int_string)|[ordinal](grammar.md#ordinal)|
+|[consolidate](grammar#consolidate)|[int_string](grammar#int_string)|[ordinal](grammar#ordinal)|
 ### identify.c
 
 | | | |
 |-|-|-|
-|[identify](identify.md#identify)| | |
+|[identify](identify#identify)| | |
 ### json.c
 
 | | | |
 |-|-|-|
-|[json_decode](json.md#json_decode)|[json_encode](json.md#json_encode)| |
+|[json_decode](json#json_decode)|[json_encode](json#json_encode)| |
 ### mappings.c
 
 | | | |
 |-|-|-|
-|[element_of_weighted](mappings.md#element_of_weighted)|[pretty_map](mappings.md#pretty_map)| |
+|[element_of_weighted](mappings#element_of_weighted)|[pretty_map](mappings#pretty_map)| |
 ### messaging.c
 
 | | | |
 |-|-|-|
-|[tell](messaging.md#tell)|[tell_all](messaging.md#tell_all)|[tell_direct](messaging.md#tell_direct)|
-|[tell_down](messaging.md#tell_down)|[tell_up](messaging.md#tell_up)| |
+|[tell](messaging#tell)|[tell_all](messaging#tell_all)|[tell_direct](messaging#tell_direct)|
+|[tell_down](messaging#tell_down)|[tell_up](messaging#tell_up)| |
 ### numbers.c
 
 | | | |
 |-|-|-|
-|[percent](numbers.md#percent)|[percent_of](numbers.md#percent_of)|[range](numbers.md#range)|
-|[remainder](numbers.md#remainder)|[sum](numbers.md#sum)| |
+|[percent](numbers#percent)|[percent_of](numbers#percent_of)|[range](numbers#range)|
+|[remainder](numbers#remainder)|[sum](numbers#sum)| |
 ### object.c
 
 | | | |
 |-|-|-|
-|[find_ob](object.md#find_ob)|[get_object](object.md#get_object)|[get_objects](object.md#get_objects)|
-|[getoid](object.md#getoid)|[top_environment](object.md#top_environment)| |
+|[find_ob](object#find_ob)|[get_object](object#get_object)|[get_objects](object#get_objects)|
+|[getoid](object#getoid)|[top_environment](object#top_environment)| |
 ### resolve_path.c
 
 | | | |
 |-|-|-|
-|[resolve_path](resolve_path.md#resolve_path)| | |
+|[resolve_path](resolve_path#resolve_path)| | |
 ### save.c
 
 | | | |
 |-|-|-|
-|[assure_object_save_dir](save.md#assure_object_save_dir)|[object_save_directory](save.md#object_save_directory)|[object_save_file](save.md#object_save_file)|
+|[assure_object_save_dir](save#assure_object_save_dir)|[object_save_directory](save#object_save_directory)|[object_save_file](save#object_save_file)|
 ### security.c
 
 | | | |
 |-|-|-|
-|[adminp](security.md#adminp)|[devp](security.md#devp)|[is_member](security.md#is_member)|
-|[wizardp](security.md#wizardp)| | |
+|[adminp](security#adminp)|[devp](security#devp)|[is_member](security#is_member)|
+|[wizardp](security#wizardp)| | |
 ### socket.c
 
 | | | |
 |-|-|-|
-|[dump_socket_status](socket.md#dump_socket_status)| | |
+|[dump_socket_status](socket#dump_socket_status)| | |
 ### string.c
 
 | | | |
 |-|-|-|
-|[add_commas](string.md#add_commas)|[append](string.md#append)|[chop](string.md#chop)|
-|[extract](string.md#extract)|[from_string](string.md#from_string)|[no_ansi](string.md#no_ansi)|
-|[prepend](string.md#prepend)|[reverse_string](string.md#reverse_string)|[reverse_strsrch](string.md#reverse_strsrch)|
-|[simple_list](string.md#simple_list)|[stringify](string.md#stringify)|[substr](string.md#substr)|
+|[add_commas](string#add_commas)|[append](string#append)|[chop](string#chop)|
+|[extract](string#extract)|[from_string](string#from_string)|[no_ansi](string#no_ansi)|
+|[prepend](string#prepend)|[reverse_string](string#reverse_string)|[reverse_strsrch](string#reverse_strsrch)|
+|[simple_list](string#simple_list)|[stringify](string#stringify)|[substr](string#substr)|
 ### system.c
 
 | | | |
 |-|-|-|
-|[_error](system.md#_error)|[_ok](system.md#_ok)|[_warn](system.md#_warn)|
-|[admin_email](system.md#admin_email)|[arch](system.md#arch)|[baselib_name](system.md#baselib_name)|
-|[baselib_version](system.md#baselib_version)|[driver_version](system.md#driver_version)|[lib_name](system.md#lib_name)|
-|[lib_version](system.md#lib_version)|[log_dir](system.md#log_dir)|[mud_config](system.md#mud_config)|
-|[mud_name](system.md#mud_name)|[open_status](system.md#open_status)|[port](system.md#port)|
-|[tmp_dir](system.md#tmp_dir)| | |
+|[_error](system#_error)|[_ok](system#_ok)|[_warn](system#_warn)|
+|[admin_email](system#admin_email)|[arch](system#arch)|[baselib_name](system#baselib_name)|
+|[baselib_version](system#baselib_version)|[driver_version](system#driver_version)|[lib_name](system#lib_name)|
+|[lib_version](system#lib_version)|[log_dir](system#log_dir)|[mud_config](system#mud_config)|
+|[mud_name](system#mud_name)|[open_status](system#open_status)|[port](system#port)|
+|[tmp_dir](system#tmp_dir)| | |
 ### time.c
 
 | | | |
 |-|-|-|
-|[ldate](time.md#ldate)|[ltime](time.md#ltime)|[time_frac](time.md#time_frac)|
-|[time_ms](time.md#time_ms)| | |
+|[ldate](time#ldate)|[ltime](time#ltime)|[time_frac](time#time_frac)|
+|[time_ms](time#time_ms)| | |
 ### user.c
 
 | | | |
 |-|-|-|
-|[user_core_data_directory](user.md#user_core_data_directory)|[user_data_directory](user.md#user_data_directory)|[user_data_file](user.md#user_data_file)|
-|[user_mob_data](user.md#user_mob_data)|[user_path](user.md#user_path)| |
+|[user_core_data_directory](user#user_core_data_directory)|[user_data_directory](user#user_data_directory)|[user_data_file](user#user_data_file)|
+|[user_mob_data](user#user_mob_data)|[user_path](user#user_path)| |
