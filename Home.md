@@ -2,7 +2,6 @@
 
 ### arrays.c
 
-| | | |
 |<!-- -->|<!-- -->|<!-- -->|
 |---|---|---|
 |[distinct_array](arrays#distinct_array)|[remove_array_element](arrays#remove_array_element)|[reverse_array](arrays#reverse_array)|
@@ -10,14 +9,12 @@
 
 ### base64.c
 
-| | | |
 |<!-- -->|<!-- -->|<!-- -->|
 |---|---|---|
 |[base64_decode](base64#base64_decode)|[base64_encode](base64#base64_encode)| |
 
 ### data.c
 
-| | | |
 |<!-- -->|<!-- -->|<!-- -->|
 |---|---|---|
 |[data_del](data#data_del)|[data_inc](data#data_inc)|[data_value](data#data_value)|
@@ -25,21 +22,18 @@
 
 ### description.c
 
-| | | |
 |<!-- -->|<!-- -->|<!-- -->|
 |---|---|---|
 |[get_long](description#get_long)|[get_short](description#get_short)| |
 
 ### directory.c
 
-| | | |
 |<!-- -->|<!-- -->|<!-- -->|
 |---|---|---|
 |[assure_dir](directory#assure_dir)|[query_directory](directory#query_directory)| |
 
 ### english.c
 
-| | | |
 |<!-- -->|<!-- -->|<!-- -->|
 |---|---|---|
 |[cap_significant_words](english#cap_significant_words)|[cap_words](english#cap_words)|[objective](english#objective)|
@@ -48,7 +42,6 @@
 
 ### exists.c
 
-| | | |
 |<!-- -->|<!-- -->|<!-- -->|
 |---|---|---|
 |[cfile_exists](exists#cfile_exists)|[directory_exists](exists#directory_exists)|[file_exists](exists#file_exists)|
@@ -56,7 +49,6 @@
 
 ### file.c
 
-| | | |
 |<!-- -->|<!-- -->|<!-- -->|
 |---|---|---|
 |[assure_file](file#assure_file)|[dir_file](file#dir_file)|[explode_file](file#explode_file)|
@@ -65,7 +57,6 @@
 
 ### function.c
 
-| | | |
 |<!-- -->|<!-- -->|<!-- -->|
 |---|---|---|
 |[assemble_call_back](function#assemble_call_back)|[call_back](function#call_back)|[call_trace](function#call_trace)|
@@ -73,35 +64,30 @@
 
 ### grammar.c
 
-| | | |
 |<!-- -->|<!-- -->|<!-- -->|
 |---|---|---|
 |[consolidate](grammar#consolidate)|[int_string](grammar#int_string)|[ordinal](grammar#ordinal)|
 
 ### identify.c
 
-| | | |
 |<!-- -->|<!-- -->|<!-- -->|
 |---|---|---|
 |[identify](identify#identify)| | |
 
 ### json.c
 
-| | | |
 |<!-- -->|<!-- -->|<!-- -->|
 |---|---|---|
 |[json_decode](json#json_decode)|[json_encode](json#json_encode)| |
 
 ### mappings.c
 
-| | | |
 |<!-- -->|<!-- -->|<!-- -->|
 |---|---|---|
 |[element_of_weighted](mappings#element_of_weighted)|[pretty_map](mappings#pretty_map)| |
 
 ### messaging.c
 
-| | | |
 |<!-- -->|<!-- -->|<!-- -->|
 |---|---|---|
 |[tell](messaging#tell)|[tell_all](messaging#tell_all)|[tell_direct](messaging#tell_direct)|
@@ -109,7 +95,6 @@
 
 ### numbers.c
 
-| | | |
 |<!-- -->|<!-- -->|<!-- -->|
 |---|---|---|
 |[percent](numbers#percent)|[percent_of](numbers#percent_of)|[range](numbers#range)|
@@ -117,7 +102,6 @@
 
 ### object.c
 
-| | | |
 |<!-- -->|<!-- -->|<!-- -->|
 |---|---|---|
 |[find_ob](object#find_ob)|[get_object](object#get_object)|[get_objects](object#get_objects)|
@@ -125,21 +109,18 @@
 
 ### resolve_path.c
 
-| | | |
 |<!-- -->|<!-- -->|<!-- -->|
 |---|---|---|
 |[resolve_path](resolve_path#resolve_path)| | |
 
 ### save.c
 
-| | | |
 |<!-- -->|<!-- -->|<!-- -->|
 |---|---|---|
 |[assure_object_save_dir](save#assure_object_save_dir)|[object_save_directory](save#object_save_directory)|[object_save_file](save#object_save_file)|
 
 ### security.c
 
-| | | |
 |<!-- -->|<!-- -->|<!-- -->|
 |---|---|---|
 |[adminp](security#adminp)|[devp](security#devp)|[is_member](security#is_member)|
@@ -147,14 +128,12 @@
 
 ### socket.c
 
-| | | |
 |<!-- -->|<!-- -->|<!-- -->|
 |---|---|---|
 |[dump_socket_status](socket#dump_socket_status)| | |
 
 ### string.c
 
-| | | |
 |<!-- -->|<!-- -->|<!-- -->|
 |---|---|---|
 |[add_commas](string#add_commas)|[append](string#append)|[chop](string#chop)|
@@ -164,7 +143,6 @@
 
 ### system.c
 
-| | | |
 |<!-- -->|<!-- -->|<!-- -->|
 |---|---|---|
 |[_error](system#_error)|[_ok](system#_ok)|[_warn](system#_warn)|
@@ -176,7 +154,6 @@
 
 ### time.c
 
-| | | |
 |<!-- -->|<!-- -->|<!-- -->|
 |---|---|---|
 |[ldate](time#ldate)|[ltime](time#ltime)|[time_frac](time#time_frac)|
@@ -184,7 +161,6 @@
 
 ### user.c
 
-| | | |
 |<!-- -->|<!-- -->|<!-- -->|
 |---|---|---|
 |[user_core_data_directory](user#user_core_data_directory)|[user_data_directory](user#user_data_directory)|[user_data_file](user#user_data_file)|
