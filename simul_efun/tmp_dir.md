@@ -6,7 +6,7 @@
 
 ### RETURNS
 
-    string - - The temporary directory.
+    string - The temporary directory.
 
 ## DESCRIPTION
 

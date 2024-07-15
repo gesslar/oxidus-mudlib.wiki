@@ -11,7 +11,7 @@
 
 ### RETURNS
 
-    int - - Always returns 1, unless there is no previous object.
+    int - Always returns 1, unless there is no previous object.
 
 ## DESCRIPTION
 

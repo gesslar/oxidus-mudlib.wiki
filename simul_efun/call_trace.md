@@ -10,7 +10,7 @@
 
 ### RETURNS
 
-    string - - The formatted call stack trace.
+    string - The formatted call stack trace.
 
 ## DESCRIPTION
 

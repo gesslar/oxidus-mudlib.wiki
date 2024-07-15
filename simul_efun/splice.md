@@ -13,7 +13,7 @@
 
 ### RETURNS
 
-    mixed[] - - A new array reflecting the desired modifications.
+    mixed[] - A new array reflecting the desired modifications.
 
 ## DESCRIPTION
 

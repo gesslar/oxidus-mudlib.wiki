@@ -11,7 +11,7 @@
 
 ### RETURNS
 
-    float - - The percentage of `a` in `b`.
+    float - The percentage of `a` in `b`.
 
 ## DESCRIPTION
 

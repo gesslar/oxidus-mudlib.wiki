@@ -10,7 +10,7 @@
 
 ### RETURNS
 
-    int - - 1 if the function is valid, otherwise 0.
+    int - 1 if the function is valid, otherwise 0.
 
 ## DESCRIPTION
 

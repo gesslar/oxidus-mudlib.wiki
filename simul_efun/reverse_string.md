@@ -10,7 +10,7 @@
 
 ### RETURNS
 
-    string - - The reversed string.
+    string - The reversed string.
 
 ## DESCRIPTION
 

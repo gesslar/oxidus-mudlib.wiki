@@ -11,7 +11,7 @@
 
 ### RETURNS
 
-    int - - 1 if the user is a member of the group, otherwise 0.
+    int - 1 if the user is a member of the group, otherwise 0.
 
 ## DESCRIPTION
 

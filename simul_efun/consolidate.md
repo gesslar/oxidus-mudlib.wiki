@@ -11,7 +11,7 @@
 
 ### RETURNS
 
-    string - - The consolidated string.
+    string - The consolidated string.
 
 ## DESCRIPTION
 

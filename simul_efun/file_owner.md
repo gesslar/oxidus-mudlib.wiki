@@ -10,7 +10,7 @@
 
 ### RETURNS
 
-    string - - The owner of the file, or 0 if not found.
+    string - The owner of the file, or 0 if not found.
 
 ## DESCRIPTION
 

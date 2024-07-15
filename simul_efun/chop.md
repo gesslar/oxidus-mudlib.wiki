@@ -12,7 +12,7 @@
 
 ### RETURNS
 
-    string - - The string with the substring chopped off if it was present.
+    string - The string with the substring chopped off if it was present.
 
 ## DESCRIPTION
 

@@ -11,7 +11,7 @@
 
 ### RETURNS
 
-    string - - The original string with the appended string if it was not already present.
+    string - The original string with the appended string if it was not already present.
 
 ## DESCRIPTION
 

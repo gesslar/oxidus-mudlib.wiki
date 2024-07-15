@@ -10,7 +10,7 @@
 
 ### RETURNS
 
-    string - - The name of the file corresponding to the object.
+    string - The name of the file corresponding to the object.
 
 ## DESCRIPTION
 

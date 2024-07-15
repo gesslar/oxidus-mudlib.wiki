@@ -10,7 +10,7 @@
 
 ### RETURNS
 
-    int - - 1 if the directory exists or was created successfully, otherwise 0.
+    int - 1 if the directory exists or was created successfully, otherwise 0.
 
 ## DESCRIPTION
 

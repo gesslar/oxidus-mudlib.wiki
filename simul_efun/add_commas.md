@@ -10,7 +10,7 @@
 
 ### RETURNS
 
-    string - - The number with commas added as a string.
+    string - The number with commas added as a string.
 
 ## DESCRIPTION
 

@@ -6,7 +6,7 @@
 
 ### RETURNS
 
-    string - - A randomly generated version 4 UUID.
+    string - A randomly generated version 4 UUID.
 
 ## DESCRIPTION
 

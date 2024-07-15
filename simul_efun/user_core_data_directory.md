@@ -10,7 +10,7 @@
 
 ### RETURNS
 
-    string - - The directory path for the user's core data directory, or 0 if the input is invalid.
+    string - The directory path for the user's core data directory, or 0 if the input is invalid.
 
 ## DESCRIPTION
 

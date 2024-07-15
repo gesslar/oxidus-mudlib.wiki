@@ -10,7 +10,7 @@
 
 ### RETURNS
 
-    string - - The decoded string.
+    string - The decoded string.
 
 ## DESCRIPTION
 

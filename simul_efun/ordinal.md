@@ -10,7 +10,7 @@
 
 ### RETURNS
 
-    string - - The ordinal string representation of the integer.
+    string - The ordinal string representation of the integer.
 
 ## DESCRIPTION
 

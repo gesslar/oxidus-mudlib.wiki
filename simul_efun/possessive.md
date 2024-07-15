@@ -10,7 +10,7 @@
 
 ### RETURNS
 
-    string - - The possessive adjective.
+    string - The possessive adjective.
 
 ## DESCRIPTION
 

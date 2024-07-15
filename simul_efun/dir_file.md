@@ -10,7 +10,7 @@
 
 ### RETURNS
 
-    string[] - - An array containing the directory and file name components.
+    string[] - An array containing the directory and file name components.
 
 ## DESCRIPTION
 

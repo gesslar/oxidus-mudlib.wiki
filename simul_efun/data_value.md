@@ -12,7 +12,7 @@
 
 ### RETURNS
 
-    mixed - - The value associated with the key, or the default value if the key is not found.
+    mixed - The value associated with the key, or the default value if the key is not found.
 
 ## DESCRIPTION
 

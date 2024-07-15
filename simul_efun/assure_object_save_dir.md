@@ -10,7 +10,7 @@
 
 ### RETURNS
 
-    string - - The save directory path for the object, or 0 if creation failed.
+    string - The save directory path for the object, or 0 if creation failed.
 
 ## DESCRIPTION
 

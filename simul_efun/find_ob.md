@@ -12,7 +12,7 @@
 
 ### RETURNS
 
-    object - - The found object, or 0 if not found.
+    object - The found object, or 0 if not found.
 
 ## DESCRIPTION
 

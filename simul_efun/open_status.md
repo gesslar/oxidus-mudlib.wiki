@@ -6,7 +6,7 @@
 
 ### RETURNS
 
-    string - - The open status of the MUD.
+    string - The open status of the MUD.
 
 ## DESCRIPTION
 

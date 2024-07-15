@@ -11,7 +11,7 @@
 
 ### RETURNS
 
-    int - - 1 if the key was found and deleted, 0 otherwise.
+    int - 1 if the key was found and deleted, 0 otherwise.
 
 ## DESCRIPTION
 

@@ -10,7 +10,7 @@
 
 ### RETURNS
 
-    mixed - - The deserialized LPC value.
+    mixed - The deserialized LPC value.
 
 ## DESCRIPTION
 

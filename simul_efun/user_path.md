@@ -10,7 +10,7 @@
 
 ### RETURNS
 
-    string - - The home directory path for the user.
+    string - The home directory path for the user.
 
 ## DESCRIPTION
 

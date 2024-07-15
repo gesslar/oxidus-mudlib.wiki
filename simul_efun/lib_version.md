@@ -6,7 +6,7 @@
 
 ### RETURNS
 
-    string - - The library version.
+    string - The library version.
 
 ## DESCRIPTION
 

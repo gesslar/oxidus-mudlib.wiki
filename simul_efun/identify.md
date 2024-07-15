@@ -11,7 +11,7 @@
 
 ### RETURNS
 
-    string - - The string representation of the variable.
+    string - The string representation of the variable.
 
 ## DESCRIPTION
 

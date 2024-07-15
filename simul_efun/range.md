@@ -12,7 +12,7 @@
 
 ### RETURNS
 
-    float - - The value, constrained within the range of `min` to `max`.
+    float - The value, constrained within the range of `min` to `max`.
 
 ## DESCRIPTION
 

@@ -11,7 +11,7 @@
 
 ### RETURNS
 
-    mixed - - The LPC value represented by the string.
+    mixed - The LPC value represented by the string.
 
 ## DESCRIPTION
 

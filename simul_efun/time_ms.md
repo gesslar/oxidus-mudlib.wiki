@@ -10,7 +10,7 @@
 
 ### RETURNS
 
-    int - - The time value converted to milliseconds.
+    int - The time value converted to milliseconds.
 
 ## DESCRIPTION
 

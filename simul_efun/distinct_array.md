@@ -10,7 +10,7 @@
 
 ### RETURNS
 
-    mixed[] - - A new array with distinct elements from the input array.
+    mixed[] - A new array with distinct elements from the input array.
 
 ## DESCRIPTION
 

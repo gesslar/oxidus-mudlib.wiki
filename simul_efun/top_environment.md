@@ -10,7 +10,7 @@
 
 ### RETURNS
 
-    object - - The top-level environment of the object.
+    object - The top-level environment of the object.
 
 ## DESCRIPTION
 

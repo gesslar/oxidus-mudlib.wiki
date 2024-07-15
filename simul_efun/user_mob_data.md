@@ -10,7 +10,7 @@
 
 ### RETURNS
 
-    string - - The file path for the user's mob data file, or 0 if the input is invalid.
+    string - The file path for the user's mob data file, or 0 if the input is invalid.
 
 ## DESCRIPTION
 

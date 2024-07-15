@@ -11,7 +11,7 @@
 
 ### RETURNS
 
-    string - - The last few lines of the file.
+    string - The last few lines of the file.
 
 ## DESCRIPTION
 

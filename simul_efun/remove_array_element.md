@@ -12,7 +12,7 @@
 
 ### RETURNS
 
-    mixed[] - - A new array with specified elements removed.
+    mixed[] - A new array with specified elements removed.
 
 ## DESCRIPTION
 

@@ -11,7 +11,7 @@
 
 ### RETURNS
 
-    string - - The resolved absolute path.
+    string - The resolved absolute path.
 
 ## DESCRIPTION
 

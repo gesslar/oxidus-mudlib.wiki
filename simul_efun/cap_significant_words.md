@@ -11,7 +11,7 @@
 
 ### RETURNS
 
-    string - - The string with significant words capitalized.
+    string - The string with significant words capitalized.
 
 ## DESCRIPTION
 

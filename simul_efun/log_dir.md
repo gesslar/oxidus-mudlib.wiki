@@ -6,7 +6,7 @@
 
 ### RETURNS
 
-    string - - The log directory.
+    string - The log directory.
 
 ## DESCRIPTION
 

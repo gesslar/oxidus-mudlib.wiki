@@ -11,7 +11,7 @@
 
 ### RETURNS
 
-    string - - The long description of the object, including any extra long descriptions.
+    string - The long description of the object, including any extra long descriptions.
 
 ## DESCRIPTION
 

@@ -6,7 +6,7 @@
 
 ### RETURNS
 
-    string - - The driver version.
+    string - The driver version.
 
 ## DESCRIPTION
 

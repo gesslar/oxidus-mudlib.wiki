@@ -10,7 +10,7 @@
 
 ### RETURNS
 
-    int - - 1 if the file exists, otherwise 0.
+    int - 1 if the file exists, otherwise 0.
 
 ## DESCRIPTION
 

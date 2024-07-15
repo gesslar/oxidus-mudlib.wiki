@@ -10,7 +10,7 @@
 
 ### RETURNS
 
-    string - - The objective pronoun.
+    string - The objective pronoun.
 
 ## DESCRIPTION
 

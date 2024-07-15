@@ -6,7 +6,7 @@
 
 ### RETURNS
 
-    int - - The port number.
+    int - The port number.
 
 ## DESCRIPTION
 

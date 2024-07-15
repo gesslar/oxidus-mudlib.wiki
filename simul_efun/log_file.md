@@ -12,7 +12,7 @@
 
 ### RETURNS
 
-    int - - 1 if the log message was written successfully, otherwise 0.
+    int - 1 if the log message was written successfully, otherwise 0.
 
 ## DESCRIPTION
 

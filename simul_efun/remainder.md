@@ -11,7 +11,7 @@
 
 ### RETURNS
 
-    float - - The remainder of `a` divided by `b`.
+    float - The remainder of `a` divided by `b`.
 
 ## DESCRIPTION
 

@@ -10,7 +10,7 @@
 
 ### RETURNS
 
-    string - - The reflexive pronoun.
+    string - The reflexive pronoun.
 
 ## DESCRIPTION
 

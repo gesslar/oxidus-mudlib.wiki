@@ -10,7 +10,7 @@
 
 ### RETURNS
 
-    string - - The formatted string representation of the mapping.
+    string - The formatted string representation of the mapping.
 
 ## DESCRIPTION
 

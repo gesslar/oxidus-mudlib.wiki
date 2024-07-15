@@ -6,7 +6,7 @@
 
 ### RETURNS
 
-    string - - The formatted socket status information.
+    string - The formatted socket status information.
 
 ## DESCRIPTION
 

@@ -10,7 +10,7 @@
 
 ### RETURNS
 
-    string - - The worded number representation of the integer.
+    string - The worded number representation of the integer.
 
 ## DESCRIPTION
 

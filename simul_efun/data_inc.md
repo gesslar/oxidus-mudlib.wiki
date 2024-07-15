@@ -12,7 +12,7 @@
 
 ### RETURNS
 
-    int - - The new value after incrementing.
+    int - The new value after incrementing.
 
 ## DESCRIPTION
 

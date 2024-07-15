@@ -10,7 +10,7 @@
 
 ### RETURNS
 
-    float - - The time value converted to a fractional value in seconds.
+    float - The time value converted to a fractional value in seconds.
 
 ## DESCRIPTION
 

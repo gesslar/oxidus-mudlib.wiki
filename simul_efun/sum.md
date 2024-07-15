@@ -10,7 +10,7 @@
 
 ### RETURNS
 
-    int - - The sum of all elements in the array.
+    int - The sum of all elements in the array.
 
 ## DESCRIPTION
 

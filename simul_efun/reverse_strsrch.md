@@ -12,7 +12,7 @@
 
 ### RETURNS
 
-    int - - The position of the substring in the string, or -1 if not found.
+    int - The position of the substring in the string, or -1 if not found.
 
 ## DESCRIPTION
 

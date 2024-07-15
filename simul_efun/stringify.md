@@ -10,7 +10,7 @@
 
 ### RETURNS
 
-    string - - The string representation of the value.
+    string - The string representation of the value.
 
 ## DESCRIPTION
 

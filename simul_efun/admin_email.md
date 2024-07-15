@@ -6,7 +6,7 @@
 
 ### RETURNS
 
-    string - - The admin email address.
+    string - The admin email address.
 
 ## DESCRIPTION
 

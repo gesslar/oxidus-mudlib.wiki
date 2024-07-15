@@ -11,7 +11,7 @@
 
 ### RETURNS
 
-    mixed - - The result of the callback execution.
+    mixed - The result of the callback execution.
 
 ## DESCRIPTION
 

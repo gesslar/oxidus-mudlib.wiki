@@ -10,7 +10,7 @@
 
 ### RETURNS
 
-    string - - The string without ANSI codes.
+    string - The string without ANSI codes.
 
 ## DESCRIPTION
 

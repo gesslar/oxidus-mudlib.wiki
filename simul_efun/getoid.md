@@ -10,7 +10,7 @@
 
 ### RETURNS
 
-    int - - The unique object ID.
+    int - The unique object ID.
 
 ## DESCRIPTION
 

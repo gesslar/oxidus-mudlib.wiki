@@ -10,7 +10,7 @@
 
 ### RETURNS
 
-    string - - The save directory path for the object.
+    string - The save directory path for the object.
 
 ## DESCRIPTION
 

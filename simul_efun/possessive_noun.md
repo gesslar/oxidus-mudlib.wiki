@@ -10,7 +10,7 @@
 
 ### RETURNS
 
-    string - - The possessive form of the noun.
+    string - The possessive form of the noun.
 
 ## DESCRIPTION
 

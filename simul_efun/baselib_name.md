@@ -6,7 +6,7 @@
 
 ### RETURNS
 
-    string - - The base library name.
+    string - The base library name.
 
 ## DESCRIPTION
 

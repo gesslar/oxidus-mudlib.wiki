@@ -10,7 +10,7 @@
 
 ### RETURNS
 
-    mixed[] - - A new array with elements in reverse order.
+    mixed[] - A new array with elements in reverse order.
 
 ## DESCRIPTION
 

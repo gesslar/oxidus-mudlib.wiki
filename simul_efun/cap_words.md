@@ -10,7 +10,7 @@
 
 ### RETURNS
 
-    string - - The capitalized string.
+    string - The capitalized string.
 
 ## DESCRIPTION
 

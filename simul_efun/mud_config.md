@@ -10,7 +10,7 @@
 
 ### RETURNS
 
-    mixed - - The configuration value.
+    mixed - The configuration value.
 
 ## DESCRIPTION
 

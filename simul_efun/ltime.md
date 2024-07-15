@@ -11,7 +11,7 @@
 
 ### RETURNS
 
-    string - - The formatted time string.
+    string - The formatted time string.
 
 ## DESCRIPTION
 

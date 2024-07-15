@@ -11,7 +11,7 @@
 
 ### RETURNS
 
-    object - - The located object, or 0 if not found.
+    object - The located object, or 0 if not found.
 
 ## DESCRIPTION
 

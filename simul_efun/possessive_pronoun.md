@@ -10,7 +10,7 @@
 
 ### RETURNS
 
-    string - - The possessive pronoun.
+    string - The possessive pronoun.
 
 ## DESCRIPTION
 

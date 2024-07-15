@@ -12,7 +12,7 @@
 
 ### RETURNS
 
-    mixed - - The located object(s), or 0 if not found.
+    mixed - The located object(s), or 0 if not found.
 
 ## DESCRIPTION
 

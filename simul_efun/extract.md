@@ -12,7 +12,7 @@
 
 ### RETURNS
 
-    string - - The extracted substring.
+    string - The extracted substring.
 
 ## DESCRIPTION
 

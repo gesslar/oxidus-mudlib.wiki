@@ -10,7 +10,7 @@
 
 ### RETURNS
 
-    string - - The Base64 encoded string.
+    string - The Base64 encoded string.
 
 ## DESCRIPTION
 

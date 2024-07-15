@@ -6,7 +6,7 @@
 
 ### RETURNS
 
-    string - - The name of the MUD.
+    string - The name of the MUD.
 
 ## DESCRIPTION
 

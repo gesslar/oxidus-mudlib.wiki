@@ -10,7 +10,7 @@
 
 ### RETURNS
 
-    string[] - - An array of lines from the file.
+    string[] - An array of lines from the file.
 
 ## DESCRIPTION
 

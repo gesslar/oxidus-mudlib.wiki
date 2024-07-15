@@ -10,7 +10,7 @@
 
 ### RETURNS
 
-    mixed[] - - The assembled callback.
+    mixed[] - The assembled callback.
 
 ## DESCRIPTION
 

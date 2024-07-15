@@ -10,7 +10,7 @@
 
 ### RETURNS
 
-    string - - The path to the temporary file.
+    string - The path to the temporary file.
 
 ## DESCRIPTION
 

@@ -10,7 +10,7 @@
 
 ### RETURNS
 
-    mixed - - The selected element.
+    mixed - The selected element.
 
 ## DESCRIPTION
 

@@ -11,7 +11,7 @@
 
 ### RETURNS
 
-    string - - The simple list string.
+    string - The simple list string.
 
 ## DESCRIPTION
 

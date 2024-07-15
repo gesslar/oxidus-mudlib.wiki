@@ -11,7 +11,7 @@
 
 ### RETURNS
 
-    int - - 1 if the value is found, 0 otherwise.
+    int - 1 if the value is found, 0 otherwise.
 
 ## DESCRIPTION
 

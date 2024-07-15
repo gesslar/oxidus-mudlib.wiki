@@ -10,7 +10,7 @@
 
 ### RETURNS
 
-    int - - 1 if the user data file exists, otherwise 0.
+    int - 1 if the user data file exists, otherwise 0.
 
 ## DESCRIPTION
 

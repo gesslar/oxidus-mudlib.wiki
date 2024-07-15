@@ -11,7 +11,7 @@
 
 ### RETURNS
 
-    string - - The JSON string representation of the LPC value.
+    string - The JSON string representation of the LPC value.
 
 ## DESCRIPTION
 

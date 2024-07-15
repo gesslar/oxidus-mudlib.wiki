@@ -10,7 +10,7 @@
 
 ### RETURNS
 
-    string - - The subjective pronoun.
+    string - The subjective pronoun.
 
 ## DESCRIPTION
 

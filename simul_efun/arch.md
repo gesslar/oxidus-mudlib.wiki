@@ -6,7 +6,7 @@
 
 ### RETURNS
 
-    string - - The system architecture.
+    string - The system architecture.
 
 ## DESCRIPTION
 
